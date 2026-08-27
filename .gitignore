@@ -1,0 +1,5 @@
+.env             → protects API keys 🔐
+__pycache__/     → Python temporary files
+*.pyc            → compiled Python files
+aura_history.db  → local chat database
+.venv/           → virtual environment

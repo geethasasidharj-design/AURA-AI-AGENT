@@ -1,0 +1,6 @@
+streamlit
+python-dotenv
+groq
+ollama
+tavily-python
+pypdf
